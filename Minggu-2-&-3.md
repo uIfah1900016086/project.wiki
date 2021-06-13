@@ -1,0 +1,2 @@
+Pada minggu 2 dan 3 saya gabungankan untuk membuat progress. Aplikasi yang akan saya buat adalah aplikasi arisan berbasis web.
+Langkah-langkahnya yaitu membuat model API serta membuat data peserta arisan dan halaman login. Membuat tampilan halaman list beserta fungsi CRUD yaitu delete peserta arisan.
